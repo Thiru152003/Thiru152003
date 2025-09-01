@@ -1,40 +1,37 @@
-# Hi there 👋, I'm Thirunavukkarasu  
+# Hey, I am Thirunavukkarasu! 👋  
 
-💻 **Cloud & DevOps Engineer** | ☁️ AWS | ☸️ Kubernetes | 🔧 Terraform | 🐳 Docker  
-
----
-
-### 👨‍💻 About Me
-I’m an aspiring **Cloud Engineer** passionate about building scalable **cloud-native solutions** and automating infrastructure with modern **DevOps practices**.  
-- 🌩️ Hands-on with **AWS, Kubernetes, Terraform, Docker**  
-- 🛠️ Skilled in **CI/CD, Ansible, GitHub, Nexus, Grafana, Nginx**  
-- 📊 Experienced with monitoring, deployments, and cloud automation  
-- ⚡ Quick learner & team player, always exploring new cloud tech  
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=4A90E2&width=600&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+%7C+Docker;Always+learning+and+building+🚀)](https://git.io/typing-svg)
 
 ---
 
-### 🚀 Skills & Tools
-- **Cloud:** AWS (EC2, S3, IAM, VPC), Azure  
-- **Containers:** Docker, Kubernetes  
-- **IaC & Automation:** Terraform, Ansible  
-- **DevOps Tools:** Git, GitHub, Nexus, Grafana  
-- **Web & OS:** Apache, Nginx, Ubuntu, PowerShell  
+## 🧑🏻‍💻 About Me
+I am an aspiring **Cloud Engineer** focused on building **scalable cloud-native solutions** and automating infrastructure with modern **DevOps practices**.  
+Currently learning and working on:  
+- ☁️ **AWS & Azure**  
+- ☸️ **Kubernetes & Docker**  
+- 🔧 **Terraform & Ansible**  
+- 🚀 **CI/CD pipelines with GitHub Actions & Jenkins**  
 
 ---
 
-### 📜 Certifications
-- ✅ AWS Cloud Practitioner  
-- ✅ Azure & AWS DevOps  
-- ✅ PGDCA  
-- ✅ Type Writing Junior (First Class)  
+## ⚒️ Dev Stack
+`AWS` `Kubernetes` `Terraform` `Docker` `Ansible` `GitHub` `Grafana` `Nginx` `Ubuntu`
 
 ---
 
-### 📫 Connect with Me
-- 📍 Puducherry, India  
-- 📧 [thirunavukkarasu650@gmail.com](mailto:thirunavukkarasu650@gmail.com)  
-- 📞 8072342837  
+## 📑 Projects
+- 📝 **Ghost Blog on Kubernetes** → Deployed scalable Ghost blog with MySQL using Helm  
+- ⚙️ **Harbor Helm Chart** → Built custom Harbor deployment with PostgreSQL & Redis on Kubernetes  
+- 🔐 **Vault on Kubernetes** → Deployed HashiCorp Vault using official images with PostgreSQL backend  
+- 🌐 **WordPress Helm Chart** → WordPress with MySQL and Ingress HTTPS setup  
 
 ---
 
-⭐️ _"Always learning, always building."_  
+## 📈 My Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=thirunavukkarasu&show_icons=true&theme=tokyonight)  
+![GitHub Streak](https://streak-stats.demolab.com?user=thirunavukkarasu&theme=tokyonight&hide_border=true)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thirunavukkarasu&layout=compact&theme=tokyonight)
+
+---
+
+⭐️ *"Always learning, always building."*
