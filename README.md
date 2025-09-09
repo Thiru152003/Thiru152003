@@ -1,4 +1,4 @@
-# Hey, I am Thirunavukkarasu! 👋  
+# Hey, I am Thirunavukkarasu!   
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=4A90E2&width=600&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+%7C+Docker;Always+learning+and+building+)](https://git.io/typing-svg)
 
